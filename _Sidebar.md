@@ -5,7 +5,7 @@
 | 📖 **Navigation**                  | ![Banner](pictures/images/banner.jpg) |
 |------------------------------------|---------------------------------------|
 | [🏠 Home](#)                       |                                       |
-| [🛠️ Setup Guide](#-setup-guide)   | *Project Banner*                      |
+| [🛠️ Setup Guide](#-setup-guide)   |                                       |
 | [🖨️ Usage](#-usage-instructions)  |                                       |
 | [⚙️ Config](#-configuration)      |                                       |
 | [🐛 Issues](https://github.com/mochi-002/RoboTech2025-PenPlotter/issues) | |
