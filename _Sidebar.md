@@ -5,10 +5,11 @@
 | 📖 **Navigation**                  | ![Banner](pictures/images/banner.jpg) |
 |------------------------------------|---------------------------------------|
 | [🏠 Home](#)                       |                                       |
-| [🛠️ Setup Guide](#-setup-guide)   |                                       |
-| [🖨️ Usage](#-usage-instructions)  |                                       |
-| [⚙️ Config](#-configuration)      |                                       |
-| [🐛 Issues](https://github.com/mochi-002/RoboTech2025-PenPlotter/issues) | |
+| [🚀 Setup Guide](Setup-Guide)  |                                       |
+| [🎨 Usage Examples](Usage-Examples)    |                                       |
+| [⚙️ Hardware Specs](Hardware-Specs)       |                                       |
+| [💾 Workflow Explained](CI-CD-Workflow)  | |
+| [❓ Troubleshooting](Troubleshooting)    | |
 
 </div>
 
