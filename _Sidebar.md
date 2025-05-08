@@ -1,4 +1,4 @@
-# 2D Printer - RoboTech 2025 Fair
+# RoboTech2025-PenPlotter 
 
 <div align="center">
 
@@ -15,7 +15,38 @@
 ---
 
 ## 📌 Project Overview
-[... rest of your existing content ...]
+
+**RoboTech2025-PenPlotter** is an open-source 2D drawing robot that transforms digital images into physical artwork using precise G-code controlled movements. Designed for the RoboTech 2025 Fair, this system combines:
+
+### ✨ Key Features
+- **Dual Conversion Workflows**  
+  ✅ *Automated Path*: Python scripts for direct JPG → SVG → G-code conversion  
+  ✅ *Manual Path*: Integration with picsvg/Inkscape/jscut for advanced customization  
+
+- **Hardware Specifications**  
+  - **Motion System**: NEMA 17 steppers with GRBL-controlled CNC shield  
+  - **Drawing Tool**: Compatible with pens, markers, or engraving attachments  
+  - **Frame**: 3D-printed modular design (300x300mm workspace)  
+
+- **Smart Features**  
+  - ESP32 wireless control option  
+  - Runtime estimation algorithm  
+  - Auto-calibration test patterns  
+
+### 🧩 Technical Stack
+| Component       | Technology Used           |
+|-----------------|---------------------------|
+| Image Processing| OpenCV + Pillow           |
+| SVG Conversion  | Aspose.Words              | 
+| Motion Control  | GRBL 1.1f (Arduino)       |
+| Wireless Comms  | WebSockets (ESP8266/32)   |
+
+### 🎯 Project Goals
+1. Provide an accessible open-source pen plotter platform  
+2. Demonstrate image-to-physical conversion workflows  
+3. Support both educational and artistic applications  
+
+*"From pixels to paper with precision"*  
 
 ---
 
