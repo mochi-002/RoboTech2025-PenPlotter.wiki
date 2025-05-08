@@ -24,7 +24,7 @@
   ✅ *Manual Path*: Integration with picsvg/Inkscape/jscut for advanced customization  
 
 - **Hardware Specifications**  
-  - **Motion System**: NEMA 17 steppers with GRBL-controlled CNC shield  
+  - **Motion System**: 28byj-48 stepper motor with ULN2003 driver
   - **Drawing Tool**: Compatible with pens, markers, or engraving attachments  
   - **Frame**: 3D-printed modular design (300x300mm workspace)  
 
